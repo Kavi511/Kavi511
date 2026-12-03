@@ -10,9 +10,9 @@
 
 ## About Me
 
-I am a Computer Science graduate who enjoys turning challenges into practical solutions. Through hands on projects and continuous self learning, I have built a strong technical foundation along with the ability to learn independently.
+I am a Computer Science graduate who enjoys turning challenges into practical solutions. Through hands on projects and continuous self learning, I have built a strong technical foundation along with a genuine interest in technology and innovation.
 
-I adapt quickly to new environments and enjoy learning new tools and ways of working. Whether the task is analysing requirements, testing quality, supporting users, coordinating projects or improving processes, I am ready to contribute.
+I adapt quickly to new environments and enjoy learning new tools and ways of working. Whether the task is analysing requirements, testing quality, supporting users, coordinating projects or improving processes, I bring a thoughtful and dependable approach.
 
 I am also curious about emerging technology and how it can be used to solve real-world problems. Alongside my career path, I contribute to research and project management at an early stage startup.
 
@@ -45,7 +45,7 @@ I am open to opportunities across technology roles and would be glad to connect 
       <td style="border: none; padding: 0 10px 0 0;"><a href="https://grafana.com" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40" /></a></td>
       <td style="border: none; padding: 0 10px 0 0;"><a href="https://www.nginx.com" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40" /></a></td>
       <td style="border: none; padding: 0 10px 0 0;"><a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="linux" width="40" height="40" /></a></td>
-      <td style="border: none; padding: 0 10px 0 0;"><a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/ubuntu/E95420" alt="ubuntu" width="40" height="40" /></a></td>
+      <td style="border: none; padding: 0;"><a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/ubuntu/E95420" alt="ubuntu" width="40" height="40" /></a></td>
     </tr>
   </table>
 </div>
@@ -55,20 +55,20 @@ I am open to opportunities across technology roles and would be glad to connect 
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kavi511&show_icons=true&theme=dark&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Kavi511&show_icons=true&theme=dark" alt="GitHub Stats" />
 </div>
 
 ---
 
-## <img src="https://user-images.githubusercontent.com/74038190/214644145-264f4759-7633-441e-9d67-d8dda9d50d26.gif" alt="connect" width="25" height="25" style="vertical-align: middle; margin-right: 10px;" /> Connect with Me
+## <img src="https://user-images.githubusercontent.com/74038190/214644145-264f4759-7633-441e-9d67-d8dda9d50d26.gif" alt="connect" width="25" height="25" style="vertical-align: middle; margin-right: 10px;" /> Connect with me
 
 <div align="center">
   <table style="border-collapse: collapse; border: none;">
     <tr>
       <td style="border: none; padding: 0 10px 0 0;"><a href="https://www.linkedin.com/in/kavishka-herath-2ab2b3245/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="linkedin" width="40" height="40" /></a></td>
       <td style="border: none; padding: 0 10px 0 0;"><a href="https://x.com/herath_kavishka" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/x/FFFFFF" alt="x" width="40" height="40" /></a></td>
-      <td style="border: none; padding: 0 10px 0 0;"><a href="https://medium.com/@kavishkacherath" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/medium/FFFFFF" alt="medium" width="40" height="40" /></a></td>
-      <td style="border: none; padding: 0;"><a href="https://www.strava.com/athletes/142479581?utm_source=ios_share&utm_medium=social&share_sig=C7A7D3FE1768167178&_branch_match_id=1535973652957863562" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/strava/FC4C02" alt="strava" width="40" height="40" /></a></td>
+      <td style="border: none; padding: 0 10px 0 0;"><a href="https://cdn.simpleicons.org/medium/FFFFFF" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/medium/FFFFFF" alt="medium" width="40" height="40" /></a></td>
+      <td style="border: none; padding: 0;"><a href="https://www.strava.com/athletes/142479581?utm_source=ios_share&utm_medium=social&share_sig=C7A7D3FE1768167178&_branch_match_id=1535973652957863&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXL8gvz0gtKElMzk7MTU3MSy3Wz8xL0U8tKkstKs7Mz7dV0lFKrShQyCzJzM%2FMSwUAkU0xJkIAAAA%3D" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/strava/FC4C02" alt="strava" width="40" height="40" /></a></td>
     </tr>
   </table>
 </div>
