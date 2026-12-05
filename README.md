@@ -52,14 +52,6 @@ I am open to opportunities across technology roles and would be glad to connect 
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kavi511&show_icons=true&theme=dark" alt="GitHub Stats" />
-</div>
-
----
-
 ## <img src="https://user-images.githubusercontent.com/74038190/214644145-264f4759-7633-441e-9d67-d8dda9d50d26.gif" alt="connect" width="25" height="25" style="vertical-align: middle; margin-right: 10px;" /> Connect with me
 
 <div align="center">
