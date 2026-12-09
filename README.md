@@ -146,4 +146,5 @@ kavi511@dev:~$ cat ~/.contacts
 
 <div align="center">
   <img src="./assets/terminal-footer.svg" width="100%" alt="exit 0" />
+❯ neofetch --profile
 </div>
