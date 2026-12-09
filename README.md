@@ -24,7 +24,7 @@
 
 > **Computer Science Graduate | Building a Career in Digital Space | Open to Opportunities Across the Tech Industry**
 
-I enjoy turning challenges into practical solutions and adapt quickly to new tools and workflows—from analyzing requirements and testing quality to supporting users and improving processes. Alongside my career path, I contribute to research and project management at an early-stage startup.
+I enjoy turning challenges into practical solutions and adapt quickly to new tools and workflows from analyzing requirements and testing quality to supporting users and improving processes. Alongside my career path, I contribute to research and project management at an early-stage startup.
 
 <img src="./assets/leaf-stack.svg" width="100%" alt="ls ./tech-stack" />
 
