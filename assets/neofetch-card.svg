@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="100%" role="img" aria-label="neofetch system profile card for Kavishka Herath">
+  <defs>
+    <linearGradient id="crestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3FB950" />
+      <stop offset="100%" stop-color="#39C5CF" />
+    </linearGradient>
+    <clipPath id="neoClip">
+      <rect x="1" y="1" width="858" height="328" rx="12" />
+    </clipPath>
+    <style>
+      .mono {
+        font-family: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      }
+      .glow-ring {
+        animation: ringPulse 4s ease-in-out infinite;
+      }
+      @keyframes ringPulse {
+        0%, 100% { opacity: 0.75; }
+        50% { opacity: 0.25; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#neoClip)">
+    <rect x="1" y="1" width="858" height="328" rx="12" fill="#0D1117" />
+
+    <!-- Titlebar -->
+    <rect x="1" y="1" width="858" height="36" fill="#161B22" />
+    <line x1="1" y1="37" x2="859" y2="37" stroke="#30363D" stroke-width="1" />
+    <circle cx="24" cy="19" r="5.5" fill="#FF5F56" />
+    <circle cx="43" cy="19" r="5.5" fill="#FFBD2E" />
+    <circle cx="62" cy="19" r="5.5" fill="#27C93F" />
+    <text x="430" y="23" text-anchor="middle" class="mono" font-size="12" fill="#8B949E">
+      neofetch --config ~/.config/neofetch/kavi511.conf
+    </text>
+
+    <!-- Left Emblem Pane -->
+    <g transform="translate(134, 174)">
+      <!-- Subtle Rotating Orbit -->
+      <circle cx="0" cy="0" r="82" fill="none" stroke="#30363D" stroke-width="1" stroke-dasharray="5 6">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="0" cy="0" r="70" fill="#161B22" stroke="url(#crestGrad)" stroke-width="2" class="glow-ring" />
+      <polygon points="0,-54 47,-27 47,27 0,54 -47,27 -47,-27" fill="#0D1117" stroke="url(#crestGrad)" stroke-width="1.5" opacity="0.9" />
+      <text x="0" y="-4" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#3FB950">&gt;_</text>
+      <text x="0" y="22" text-anchor="middle" class="mono" font-size="17" font-weight="700" fill="#E6EDF3">K511</text>
+      <text x="0" y="106" text-anchor="middle" class="mono" font-size="11" fill="#8B949E">SYS // PROFILE</text>
+    </g>
+
+    <!-- Divider -->
+    <line x1="264" y1="54" x2="264" y2="306" stroke="#21262D" stroke-width="1.5" />
+
+    <!-- Right Neofetch Info Pane -->
+    <text x="292" y="72" class="mono" font-size="15">
+      <tspan fill="#3FB950" font-weight="700">kavi511</tspan><tspan fill="#8B949E">@</tspan><tspan fill="#39C5CF" font-weight="700">github.com</tspan>
+    </text>
+    <text x="292" y="88" class="mono" font-size="12" fill="#30363D">──────────────────────────────────────────────</text>
+
+    <text x="292" y="110" class="mono" font-size="13">
+      <tspan fill="#39C5CF" font-weight="700">User       </tspan><tspan fill="#8B949E">: </tspan><tspan fill="#E6EDF3">Kavishka Herath</tspan>
+    </text>
+    <text x="292" y="132" class="mono" font-size="13">
+      <tspan fill="#39C5CF" font-weight="700">Education  </tspan><tspan fill="#8B949E">: </tspan><tspan fill="#E6EDF3">Computer Science Graduate</tspan>
+    </text>
+    <text x="292" y="154" class="mono" font-size="13">
+      <tspan fill="#39C5CF" font-weight="700">Current    </tspan><tspan fill="#8B949E">: </tspan><tspan fill="#E6EDF3">Research &amp; Project Mgmt @ Early-Stage Startup</tspan>
+    </text>
+    <text x="292" y="176" class="mono" font-size="13">
+      <tspan fill="#39C5CF" font-weight="700">Workflow   </tspan><tspan fill="#8B949E">: </tspan><tspan fill="#E6EDF3">Requirements · QA · User Support · Process Ops</tspan>
+    </text>
+    <text x="292" y="198" class="mono" font-size="13">
+      <tspan fill="#39C5CF" font-weight="700">Shell/Code </tspan><tspan fill="#8B949E">: </tspan><tspan fill="#E6EDF3">Python · Bash · Node.js</tspan>
+    </text>
+    <text x="292" y="220" class="mono" font-size="13">
+      <tspan fill="#39C5CF" font-weight="700">Databases  </tspan><tspan fill="#8B949E">: </tspan><tspan fill="#E6EDF3">MySQL · PostgreSQL</tspan>
+    </text>
+    <text x="292" y="242" class="mono" font-size="13">
+      <tspan fill="#39C5CF" font-weight="700">Infra/IaC  </tspan><tspan fill="#8B949E">: </tspan><tspan fill="#E6EDF3">Docker · Kubernetes · Terraform · Ansible</tspan>
+    </text>
+    <text x="292" y="264" class="mono" font-size="13">
+      <tspan fill="#39C5CF" font-weight="700">CI/CD/Sec  </tspan><tspan fill="#8B949E">: </tspan><tspan fill="#E6EDF3">GitHub Actions · GitLab · ArgoCD · Jenkins · Vault</tspan>
+    </text>
+    <text x="292" y="286" class="mono" font-size="13">
+      <tspan fill="#39C5CF" font-weight="700">Obs / OS   </tspan><tspan fill="#8B949E">: </tspan><tspan fill="#E6EDF3">Prometheus · Grafana · Nginx · Linux · Ubuntu</tspan>
+    </text>
+
+    <!-- Classic Terminal Palette Bar -->
+    <g transform="translate(292, 300)">
+      <rect x="0"   y="0" width="24" height="11" rx="2" fill="#161B22" />
+      <rect x="28"  y="0" width="24" height="11" rx="2" fill="#FF5F56" />
+      <rect x="56"  y="0" width="24" height="11" rx="2" fill="#3FB950" />
+      <rect x="84"  y="0" width="24" height="11" rx="2" fill="#FFBD2E" />
+      <rect x="112" y="0" width="24" height="11" rx="2" fill="#58A6FF" />
+      <rect x="140" y="0" width="24" height="11" rx="2" fill="#BC8CFF" />
+      <rect x="168" y="0" width="24" height="11" rx="2" fill="#39C5CF" />
+      <rect x="196" y="0" width="24" height="11" rx="2" fill="#E6EDF3" />
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="858" height="328" rx="12" fill="none" stroke="#30363D" stroke-width="1.5" />
+</svg>
