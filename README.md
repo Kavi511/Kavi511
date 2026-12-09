@@ -1,6 +1,6 @@
 <div align="center">
 
-  <!-- Authentic screenfetch-style CLI Terminal Hero -->
+  <!-- Calming Tree screenfetch CLI Terminal Hero -->
   <a href="https://github.com/Kavi511">
     <img src="./assets/screenfetch-hero.svg" width="100%" alt="kavi511@github:~$ screenfetch" />
   </a>
@@ -20,17 +20,13 @@
 
 </div>
 
-<img src="./assets/section-divider.svg" width="100%" alt="" />
-
-### `❯ cat ~/about.txt`
+<img src="./assets/leaf-about.svg" width="100%" alt="cat ~/about.txt" />
 
 > **Computer Science Graduate | Building a Career in Digital Space | Open to Opportunities Across the Tech Industry**
 
 I enjoy turning challenges into practical solutions and adapt quickly to new tools and workflows—from analyzing requirements and testing quality to supporting users and improving processes. Alongside my career path, I contribute to research and project management at an early-stage startup.
 
-<img src="./assets/section-divider.svg" width="100%" alt="" />
-
-### `❯ ls ./tech-stack`
+<img src="./assets/leaf-stack.svg" width="100%" alt="ls ./tech-stack" />
 
 <div align="center">
   <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /></a>
@@ -56,9 +52,7 @@ I enjoy turning challenges into practical solutions and adapt quickly to new too
   <a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Ubuntu-0D1117?style=flat-square&logo=ubuntu&logoColor=E95420" alt="Ubuntu" /></a>
 </div>
 
-<img src="./assets/section-divider.svg" width="100%" alt="" />
-
-### `❯ ./stats.sh --streak`
+<img src="./assets/leaf-stats.svg" width="100%" alt="./stats.sh --streak" />
 
 <div align="center">
   <a href="https://github.com/Kavi511">
@@ -66,9 +60,7 @@ I enjoy turning challenges into practical solutions and adapt quickly to new too
   </a>
 </div>
 
-<img src="./assets/section-divider.svg" width="100%" alt="" />
-
-### `❯ ./connect.sh`
+<img src="./assets/leaf-connect.svg" width="100%" alt="./connect.sh" />
 
 <div align="center">
   <a href="https://www.linkedin.com/in/kavishka-herath-2ab2b3245/" target="_blank" rel="noreferrer">
